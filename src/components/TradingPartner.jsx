@@ -1,5 +1,6 @@
 import React from 'react';
-import { Handshake, Network, ShieldCheck, Building2 } from 'lucide-react';
+import { Handshake } from 'lucide-react';
+import { getAssetUrl } from '../utils/asset';
 
 export default function TradingPartner() {
   return (
@@ -26,12 +27,19 @@ export default function TradingPartner() {
               </p>
             </div>
 
-            {/* Right: Tasteful, Understated SKY Traders Display */}
+            {/* Right: SKY Traders Display with Official Logo */}
             <div className="flex-shrink-0">
-              <div className="px-8 py-5 rounded-2xl bg-cream border border-sage flex flex-col items-center justify-center text-center shadow-xs min-w-[220px]">
-                <div className="w-10 h-10 rounded-full bg-sage/50 flex items-center justify-center text-forest mb-2">
-                  <Building2 className="w-5 h-5 text-forest" />
+              <div className="px-8 py-6 rounded-3xl bg-cream border border-sage/80 flex flex-col items-center justify-center text-center shadow-xs min-w-[240px] max-w-[280px]">
+                {/* SKY Traders Official Logo */}
+                <div className="w-28 h-28 sm:w-32 sm:h-32 rounded-2xl overflow-hidden border border-sage/70 shadow-sm mb-3 bg-white/70">
+                  <img
+                    src={getAssetUrl('images/sky-traders-logo.jpg')}
+                    alt="SKY Traders Official Logo"
+                    className="w-full h-full object-cover"
+                    loading="lazy"
+                  />
                 </div>
+
                 <span className="text-xs uppercase font-medium tracking-widest text-forest/60">
                   Trading Partner
                 </span>
